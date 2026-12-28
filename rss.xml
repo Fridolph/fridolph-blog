@@ -1,4 +1,544 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>霪霖笙箫</title><description>知变·善用·持续成长·用 Dao 探索无限可能</description><link>https://fridolph.github.io/fridolph-blog/</link><templateTheme>Firefly</templateTheme><templateThemeVersion>6.10.5</templateThemeVersion><templateThemeUrl>https://github.com/CuteLeaf/Firefly</templateThemeUrl><lastBuildDate>2026年10月26日 15:09:04</lastBuildDate><item><title>从 0 到全栈 AI 简历（14）：前端转全栈，变的是看事情的角度</title><link>https://fridolph.github.io/fridolph-blog/posts/2026-09-28__fullstack-perspective-shift/</link><guid isPermaLink="true">https://fridolph.github.io/fridolph-blog/posts/2026-09-28__fullstack-perspective-shift/</guid><pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;上一篇讲的是”怎么做”：一张七步阶梯，从”一句话”走到”能验证”。&lt;/p&gt;&lt;p&gt;这一篇讲更难说清的一件事 —— &lt;strong&gt;我作为前端出身的人，做完这个项目之后，看东西的方式变了什么。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;以及：&lt;strong&gt;接下来还有 AI 功能要接，它会逼着我再变一次。&lt;/strong&gt;&lt;/p&gt;&lt;/blockquote&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>霪霖笙箫</title><description>知变·善用·持续成长·用 Dao 探索无限可能</description><link>https://fridolph.github.io/fridolph-blog/</link><templateTheme>Firefly</templateTheme><templateThemeVersion>6.10.5</templateThemeVersion><templateThemeUrl>https://github.com/CuteLeaf/Firefly</templateThemeUrl><lastBuildDate>2026年12月28日 12:48:39</lastBuildDate><item><title>从前端到全栈与 AI 应用：我的学习与知识地图</title><link>https://fridolph.github.io/fridolph-blog/posts/2026-12-20__backend-path-1/</link><guid isPermaLink="true">https://fridolph.github.io/fridolph-blog/posts/2026-12-20__backend-path-1/</guid><description>从前端工程师的视角，整理 Node.js、NestJS、数据库、工程部署与 AI 应用开发的学习路线，并用项目串起面试准备。</description><pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;section&gt;&lt;h2&gt;读这篇，我想整理清楚什么&lt;a href=&quot;#读这篇我想整理清楚什么&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;#&lt;/th&gt;&lt;th&gt;问题&lt;/th&gt;&lt;th&gt;对应内容&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;从前端走向全栈，应该先学什么？&lt;/td&gt;&lt;td&gt;学习优先级与项目主线&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;一个请求进入服务端后会经历什么？&lt;/td&gt;&lt;td&gt;HTTP、Node.js、NestJS&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;数据怎么存，权限和安全怎么保证？&lt;/td&gt;&lt;td&gt;SQL、事务、认证授权&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;一个项目怎样从本地运行走向交付？&lt;/td&gt;&lt;td&gt;测试、日志、Docker、部署&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;5&lt;/td&gt;&lt;td&gt;AI 应用和 Agent 开发需要补哪些能力？&lt;/td&gt;&lt;td&gt;模型调用、RAG、工具调用&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;面试时怎么讲自己的项目？&lt;/td&gt;&lt;td&gt;项目复盘与复习清单&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;hr /&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;写在前面&lt;a href=&quot;#写在前面&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;这段时间在整理前端转全栈的学习路线，也在继续学习 AI 应用开发。&lt;/p&gt;&lt;p&gt;看得越多，越容易遇到一个问题：需要认识的东西实在不少。&lt;/p&gt;&lt;p&gt;Node.js、NestJS、MySQL、Redis、Docker、RAG、Agent……如果把每个名字都当成一门需要立刻学完的课程，很容易同时开很多坑，却很难形成一条完整的知识链路。&lt;/p&gt;&lt;p&gt;所以我把资料重新整理了一遍，尝试回答两个问题：&lt;/p&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;现阶段，哪些内容值得优先投入？&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;这些知识怎么放进一个项目里，而不是只停留在概念上？&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;&lt;p&gt;这篇更像是我的一张学习地图，不代表里面的内容我都已经掌握。后面会根据项目实践和岗位需求，继续调整优先级。&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;一、先定主线：不是每个技术都要一起学&lt;a href=&quot;#一先定主线不是每个技术都要一起学&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;目前我的方向主要是 &lt;strong&gt;Node.js 全栈、NestJS 后端和 AI 应用开发&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;为了避免学习范围越铺越大，我把内容分成了三个层次：&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;优先级&lt;/th&gt;&lt;th&gt;内容&lt;/th&gt;&lt;th&gt;我给自己的近期目标&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;P0：优先掌握&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;HTTP、Node.js、NestJS、SQL、认证授权、安全、测试&lt;/td&gt;&lt;td&gt;能独立完成并解释一个业务模块&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;P0：结合项目&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;模型调用、流式交互、RAG 基础、部署&lt;/td&gt;&lt;td&gt;能演示 AI 项目，并说明主要链路&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;P1：按需补充&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Redis、MongoDB、异步任务、文件存储、CI/CD、Python&lt;/td&gt;&lt;td&gt;遇到实际需求或岗位要求时再深入&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;P2：先了解定位&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;MQ、Elasticsearch、高并发、微服务、Kubernetes&lt;/td&gt;&lt;td&gt;知道它们解决什么问题、引入后有什么成本&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;这里的优先级是我&lt;strong&gt;现阶段的安排&lt;/strong&gt;，不是技术本身的重要性排名。比如，之前学习过的 Elasticsearch，在搜索和 RAG 项目里可能很有价值；如果当前项目没有复杂搜索需求，就不一定需要继续深挖。&lt;/p&gt;&lt;p&gt;我也给自己定了几个学习原则：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;一个阶段尽量只保留一条项目主线，不同时展开多门完整课程。&lt;/li&gt;
+&lt;li&gt;先理解问题，再学习工具；不为了“技术栈看起来完整”引入组件。&lt;/li&gt;
+&lt;li&gt;每学一个能力，尽量结合项目回答：&lt;strong&gt;做了什么、为什么这样做、怎么验证、有什么边界&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;简历和面试里区分清楚：&lt;strong&gt;工作经验、个人实践、学习了解&lt;/strong&gt;。&lt;/li&gt;
+&lt;/ul&gt;&lt;hr /&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;二、先从一个请求开始：服务端到底在做什么&lt;a href=&quot;#二先从一个请求开始服务端到底在做什么&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;以前写前端时，我更多关注的是页面怎么发请求、怎么展示结果。开始接触后端之后，我想把中间这段补完整：&lt;/p&gt;&lt;div&gt;&lt;figure&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;pre&gt;&lt;code&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;客户端发出请求&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;2&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ DNS / CDN / Nginx（取决于实际架构）&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ NestJS 应用&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 参数校验、认证和权限检查&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;5&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 执行业务逻辑&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;6&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 访问数据库、缓存或外部服务&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;7&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 返回响应&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;这只是一个示意链路，不是每个项目都会经过 CDN、Nginx 或缓存。&lt;/p&gt;&lt;p&gt;对我来说，服务端不只是“接收参数，然后查数据库”，还需要考虑：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;输入是否有效，用户有没有操作权限。&lt;/li&gt;
+&lt;li&gt;数据写入失败时，接口怎么响应。&lt;/li&gt;
+&lt;li&gt;外部服务调用超时后，用户看到什么。&lt;/li&gt;
+&lt;li&gt;出现问题时，能不能通过日志定位。&lt;/li&gt;
+&lt;li&gt;服务部署后，配置、连接和资源怎么管理。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;我准备以一个简单业务模块作为练习：从前端发起请求，跟着代码走到 Controller、Service、数据库，再沿着响应走回来。&lt;/p&gt;&lt;section&gt;&lt;h3&gt;Node.js：先理解运行方式&lt;a href=&quot;#nodejs先理解运行方式&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;学 Node.js 时，我想先弄清楚几个容易被一句话带过的概念：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;事件循环和异步 I/O&lt;/strong&gt;：定时器、Promise、网络和文件操作如何配合执行。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;非阻塞不等于不会阻塞&lt;/strong&gt;：大量同步计算仍然可能占用事件循环，影响其他请求。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;进程与线程&lt;/strong&gt;：理解进程退出、信号、环境变量，以及 Worker Threads 的适用场景。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;资源管理&lt;/strong&gt;：连接池、超时、内存和异常处理都需要关注。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;比如，CPU 密集型任务可以考虑 Worker Threads、独立进程或外部服务；具体怎么选，还得看任务规模、通信成本和部署方式。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;我想继续回答的问题：&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Node.js 为什么适合处理很多 I/O 密集型请求？&lt;/li&gt;
+&lt;li&gt;一个耗时的同步计算，为什么会影响其他请求？&lt;/li&gt;
+&lt;li&gt;服务退出时，数据库连接和正在处理的请求怎么办？&lt;/li&gt;
+&lt;li&gt;接口变慢时，怎么区分是应用、数据库还是外部服务的问题？&lt;/li&gt;
+&lt;/ul&gt;&lt;hr /&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;三、HTTP 和 API：不只是记住几个请求方法&lt;a href=&quot;#三http-和-api不只是记住几个请求方法&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;HTTP 是前后端都要面对的基础。以前更多是调用接口，现在我希望从接口设计者的角度再理解一遍。&lt;/p&gt;&lt;section&gt;&lt;h3&gt;3.1 先把请求和响应看完整&lt;a href=&quot;#31-先把请求和响应看完整&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;一个请求里有方法、路径、请求头和请求体；一个响应里有状态码、响应头和响应体。&lt;/p&gt;&lt;p&gt;我准备重点复习这些概念：&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;概念&lt;/th&gt;&lt;th&gt;我目前的理解重点&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;DNS&lt;/td&gt;&lt;td&gt;域名如何解析到目标地址&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;HTTPS&lt;/td&gt;&lt;td&gt;使用 TLS 保护传输过程，但不能替代业务权限校验&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cookie&lt;/td&gt;&lt;td&gt;浏览器是否携带，受域名、路径、安全属性和同站策略等影响&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;SSE&lt;/td&gt;&lt;td&gt;适合服务端向客户端持续推送数据，例如部分流式输出场景&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;WebSocket&lt;/td&gt;&lt;td&gt;支持双向通信，适合需要持续双向交互的场景&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;状态码方面，至少要能解释常见的几类：&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;状态码&lt;/th&gt;&lt;th&gt;常见含义&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;200&lt;/code&gt; / &lt;code&gt;201&lt;/code&gt; / &lt;code&gt;204&lt;/code&gt;&lt;/td&gt;&lt;td&gt;成功 / 创建成功 / 成功但没有响应体&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;400&lt;/code&gt; / &lt;code&gt;401&lt;/code&gt; / &lt;code&gt;403&lt;/code&gt; / &lt;code&gt;404&lt;/code&gt;&lt;/td&gt;&lt;td&gt;请求有误 / 未认证 / 无权限 / 资源不存在&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;409&lt;/code&gt; / &lt;code&gt;429&lt;/code&gt;&lt;/td&gt;&lt;td&gt;资源冲突 / 请求过于频繁&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;500&lt;/code&gt; / &lt;code&gt;502&lt;/code&gt; / &lt;code&gt;504&lt;/code&gt;&lt;/td&gt;&lt;td&gt;服务内部错误 / 网关错误 / 网关超时&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;具体使用还要结合接口语义，不是所有业务失败都只能对应某一个固定状态码。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;3.2 API 设计里容易忽略的细节&lt;a href=&quot;#32-api-设计里容易忽略的细节&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;我给自己整理了一个基础对照：&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;方法&lt;/th&gt;&lt;th&gt;常见用途&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;GET&lt;/code&gt;&lt;/td&gt;&lt;td&gt;获取资源&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;POST&lt;/code&gt;&lt;/td&gt;&lt;td&gt;创建资源，也可以提交业务操作&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;PUT&lt;/code&gt;&lt;/td&gt;&lt;td&gt;整体替换指定资源的表示&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;PATCH&lt;/code&gt;&lt;/td&gt;&lt;td&gt;部分更新资源&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;DELETE&lt;/code&gt;&lt;/td&gt;&lt;td&gt;删除资源，需要明确是物理删除还是软删除&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;比如做 &lt;code&gt;PATCH&lt;/code&gt; 更新时，就不能只写一句“有值就更新”。&lt;code&gt;undefined&lt;/code&gt;、&lt;code&gt;null&lt;/code&gt;、&lt;code&gt;false&lt;/code&gt; 和 &lt;code&gt;0&lt;/code&gt; 可能有不同含义：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;未传字段：通常表示不修改。&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;null&lt;/code&gt;：可能表示清空，需要接口约定。&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;false&lt;/code&gt; 和 &lt;code&gt;0&lt;/code&gt;：可能是合法的新值，不能因为是假值就忽略。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;另外，分页、参数校验、错误响应、接口文档和权限校验，也需要形成统一约定。业务错误码可以存在，但不应把所有错误都伪装成 HTTP &lt;code&gt;200&lt;/code&gt;。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;我想结合项目弄清楚：&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;创建订单或执行扣款，为什么需要考虑幂等？&lt;/li&gt;
+&lt;li&gt;游标分页和页码分页分别有什么取舍？&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;PUT&lt;/code&gt; 和 &lt;code&gt;PATCH&lt;/code&gt; 在我的接口里具体怎么约定？&lt;/li&gt;
+&lt;li&gt;SSE 和 WebSocket 各自适合什么情况？&lt;/li&gt;
+&lt;/ul&gt;&lt;hr /&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;四、NestJS：把服务端能力组织起来&lt;a href=&quot;#四nestjs把服务端能力组织起来&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;接触 NestJS 时，我发现它有不少新术语。为了不只记住名称，我先按职责做了一个对照：&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;概念&lt;/th&gt;&lt;th&gt;我目前的理解&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Module&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;组织功能模块和依赖&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Controller&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;接收请求、声明路由、返回响应&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Provider / Service&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;承载业务逻辑或可注入能力&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Repository / 数据访问层&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;封装数据库读写&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;DTO&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;描述输入结构，可配合运行时校验&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Entity&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;描述持久化实体及映射&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Response DTO / VO&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;控制对外返回的数据结构&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;其中有一点我想特别记下来：&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;TypeScript 类型在运行时会被擦除，所以接口收到外部输入时，仍然需要运行时校验。&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;比如使用 NestJS Pipe、Zod 或其他校验方案，而不是只依赖 TypeScript 接口。&lt;/p&gt;&lt;section&gt;&lt;h3&gt;请求处理中的几个能力&lt;a href=&quot;#请求处理中的几个能力&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;能力&lt;/th&gt;&lt;th&gt;常见职责&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Middleware&lt;/td&gt;&lt;td&gt;处理请求进入后续框架流程前的通用逻辑&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Guard&lt;/td&gt;&lt;td&gt;判断认证和授权&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interceptor&lt;/td&gt;&lt;td&gt;处理方法执行前后的逻辑，例如日志或响应转换&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Pipe&lt;/td&gt;&lt;td&gt;参数转换和校验&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Exception Filter&lt;/td&gt;&lt;td&gt;统一处理异常和错误响应&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;我准备通过一个业务模块，把这些能力放进真实请求链路里，而不是单独背概念。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;接下来想弄清楚的问题：&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;NestJS 的依赖注入解决了什么问题？&lt;/li&gt;
+&lt;li&gt;Guard、Interceptor、Pipe 分别适合放什么逻辑？&lt;/li&gt;
+&lt;li&gt;为什么 DTO 和 Entity 不一定要共用？&lt;/li&gt;
+&lt;li&gt;统一异常处理时，怎么避免把内部错误信息直接暴露出去？&lt;/li&gt;
+&lt;li&gt;一个涉及多次数据库操作的事务，应该在哪里管理？&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;和 Java 生态做一个能力对照&lt;a href=&quot;#和-java-生态做一个能力对照&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;学习过程中也会看到不少 Java 后端资料。我给自己留了一张对照表，方便理解通用能力：&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;通用能力&lt;/th&gt;&lt;th&gt;Java 生态示例&lt;/th&gt;&lt;th&gt;Node.js / NestJS 示例&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;依赖管理与构建&lt;/td&gt;&lt;td&gt;Maven / Gradle&lt;/td&gt;&lt;td&gt;npm / pnpm、TypeScript 构建&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Web 框架&lt;/td&gt;&lt;td&gt;Spring Boot&lt;/td&gt;&lt;td&gt;NestJS / Express&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;参数校验&lt;/td&gt;&lt;td&gt;Bean Validation&lt;/td&gt;&lt;td&gt;ValidationPipe / Zod&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;数据访问&lt;/td&gt;&lt;td&gt;MyBatis / JPA&lt;/td&gt;&lt;td&gt;TypeORM / Prisma / Drizzle&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;数据库迁移&lt;/td&gt;&lt;td&gt;Flyway / Liquibase&lt;/td&gt;&lt;td&gt;ORM migration 或 SQL 迁移工具&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;统一异常&lt;/td&gt;&lt;td&gt;Controller Advice&lt;/td&gt;&lt;td&gt;Exception Filter&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;这里是&lt;strong&gt;能力上的对应&lt;/strong&gt;，不代表工具的内部实现完全一样。&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;五、数据库：会用 ORM 之外，还要理解 SQL&lt;a href=&quot;#五数据库会用-orm-之外还要理解-sql&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;如果说接口负责接收和返回数据，那么数据库就是业务状态真正落下来的地方。&lt;/p&gt;&lt;p&gt;我的近期目标不是把所有数据库都学完，而是先围绕一个关系型数据库，练习建模、SQL、索引和事务。&lt;/p&gt;&lt;section&gt;&lt;h3&gt;5.1 从表结构和查询开始&lt;a href=&quot;#51-从表结构和查询开始&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;我准备重点掌握：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;主键、外键、非空、默认值和唯一约束。&lt;/li&gt;
+&lt;li&gt;一对多、多对多以及中间表的设计。&lt;/li&gt;
+&lt;li&gt;增删改查、排序、聚合、&lt;code&gt;JOIN&lt;/code&gt; 和分页。&lt;/li&gt;
+&lt;li&gt;参数化查询，以及动态表名、排序字段等场景的白名单。&lt;/li&gt;
+&lt;li&gt;使用 &lt;code&gt;ORDER BY&lt;/code&gt; 明确排序，不依赖数据库默认返回顺序。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;比如在一个权限菜单示例里：&lt;/p&gt;&lt;div&gt;&lt;figure&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;pre&gt;&lt;code&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;用户 → 角色 → 菜单 / 权限&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;2&lt;/div&gt;&lt;/div&gt;&lt;div&gt;
+&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;menus.parentId：表示菜单层级&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;roles_menus：表示角色与菜单之间的关联&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;创建了一个菜单，不代表系统就自动知道它应该分配给哪些角色；删除菜单时，也要看实际的外键约束和业务规则。&lt;/p&gt;&lt;p&gt;ORM 可以减少样板代码，但查询慢、事务出错或者关系设计有问题时，还是需要回到 SQL 和数据库本身。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;5.2 索引和慢查询&lt;a href=&quot;#52-索引和慢查询&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;索引不是建得越多越好。它能帮助某些查询，但也会带来存储和写入维护成本。&lt;/p&gt;&lt;p&gt;我想重点理解：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;主键索引、唯一索引、普通索引和联合索引。&lt;/li&gt;
+&lt;li&gt;联合索引顺序与查询条件的关系。&lt;/li&gt;
+&lt;li&gt;数据分布、过滤和排序如何影响索引选择。&lt;/li&gt;
+&lt;li&gt;用 &lt;code&gt;EXPLAIN&lt;/code&gt; 查看执行计划，必要时结合实际执行统计。&lt;/li&gt;
+&lt;li&gt;隐式类型转换、对列使用函数等情况，可能怎样影响索引使用。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;想练习回答的问题：&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;为什么建了索引，数据库仍可能选择全表扫描？&lt;/li&gt;
+&lt;li&gt;一条 SQL 慢了，我会先看什么？&lt;/li&gt;
+&lt;li&gt;ORM 生成的 SQL 不符合预期时，怎么定位？&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;5.3 事务与并发&lt;a href=&quot;#53-事务与并发&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;事务适合保护一组需要一起提交或回滚的数据库操作，但它不会自动解决所有并发问题。&lt;/p&gt;&lt;p&gt;接下来我想结合例子理解：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;ACID 和常见隔离级别。&lt;/li&gt;
+&lt;li&gt;脏读、不可重复读、幻读。&lt;/li&gt;
+&lt;li&gt;行锁、死锁、乐观锁和悲观锁。&lt;/li&gt;
+&lt;li&gt;唯一约束、版本号、锁等机制分别解决什么问题。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;比如，两个管理员同时修改同一条菜单数据，可能出现覆盖更新；一组菜单排序如果只更新成功一半，也可能让数据处于不符合预期的状态。&lt;/p&gt;&lt;p&gt;如果使用 TypeORM 事务，还需要注意在事务内使用事务提供的 &lt;code&gt;manager&lt;/code&gt; 或 Repository。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;5.4 其他数据库先认识定位&lt;a href=&quot;#54-其他数据库先认识定位&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;数据库&lt;/th&gt;&lt;th&gt;我准备先理解的方向&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;MySQL / PostgreSQL&lt;/td&gt;&lt;td&gt;关系建模、SQL、事务和索引&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;MongoDB&lt;/td&gt;&lt;td&gt;文档模型、嵌套数据与访问模式&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;PostgreSQL 向量扩展&lt;/td&gt;&lt;td&gt;在关系型数据库中结合向量检索的可能性&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;MongoDB 同样支持索引和事务，所以选型不能简单概括为“关系型有事务，文档型没有事务”。&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;六、认证、授权与安全：前端隐藏按钮还不够&lt;a href=&quot;#六认证授权与安全前端隐藏按钮还不够&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;在前端做权限控制时，常见的是根据用户角色展示菜单和按钮。但从服务端视角看，这只是展示层的一部分。&lt;/p&gt;&lt;p&gt;我先把两个概念分开：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;认证&lt;/strong&gt;：用户是谁？&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;授权&lt;/strong&gt;：这个用户可以访问什么资源、执行什么操作？&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;比如用户修改请求中的资源 ID，试图查看别人的文档，后端仍然需要校验资源归属；前端不展示按钮，并不能阻止用户直接请求接口。&lt;/p&gt;&lt;section&gt;&lt;h3&gt;6.1 认证与授权&lt;a href=&quot;#61-认证与授权&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;我准备继续理解这些方案及边界：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Session&lt;/strong&gt;：服务端维护登录状态，多实例部署时要考虑状态共享。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;JWT&lt;/strong&gt;：常用的令牌格式；签名保护完整性，载荷默认不是加密内容。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;退出与撤销&lt;/strong&gt;：JWT 不天然支持即时注销，可以结合短有效期和状态检查等方案。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;RBAC&lt;/strong&gt;：用户关联角色，角色关联权限；菜单展示和接口授权需要分别考虑。&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;6.2 基础安全清单&lt;a href=&quot;#62-基础安全清单&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;问题&lt;/th&gt;&lt;th&gt;我需要记住的方向&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;SQL 注入&lt;/td&gt;&lt;td&gt;使用参数化查询；动态字段等内容使用白名单&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;XSS&lt;/td&gt;&lt;td&gt;根据输出场景做转义和内容安全控制；&lt;code&gt;HttpOnly&lt;/code&gt; 不能消除 XSS&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;CSRF&lt;/td&gt;&lt;td&gt;Cookie 自动携带的认证场景需考虑 SameSite、CSRF Token 等措施&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;密码存储&lt;/td&gt;&lt;td&gt;使用适合密码存储的哈希算法，例如 Argon2 或 bcrypt&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;密钥管理&lt;/td&gt;&lt;td&gt;不提交到仓库，不暴露给浏览器；使用环境变量或密钥管理方案&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;文件上传&lt;/td&gt;&lt;td&gt;限制大小、类型和访问权限，并考虑恶意文件&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;跨域&lt;/td&gt;&lt;td&gt;CORS 是浏览器跨域访问控制，不等同于认证和授权&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;日志&lt;/td&gt;&lt;td&gt;避免记录密码、Token、密钥和敏感个人信息&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;对我来说，安全不是等功能全部写完再补的一章，而是做接口、数据库和文件上传时都要带着的问题。&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;七、缓存、异步和中间件：先理解问题，再决定要不要用&lt;a href=&quot;#七缓存异步和中间件先理解问题再决定要不要用&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;这部分我暂时放在“按项目需要补充”的位置。&lt;/p&gt;&lt;section&gt;&lt;h3&gt;7.1 Redis 和缓存&lt;a href=&quot;#71-redis-和缓存&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Redis 可以用于热点数据缓存、计数、限流、共享 Session 等场景。但引入缓存之后，也需要面对数据一致性和过期问题。&lt;/p&gt;&lt;p&gt;一个常见方案是 &lt;strong&gt;Cache Aside&lt;/strong&gt;：&lt;/p&gt;&lt;div&gt;&lt;figure&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;pre&gt;&lt;code&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;读取：&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;2&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;先查缓存 → 未命中 → 查数据库 → 填充缓存&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div&gt;
+&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;更新：&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;5&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;先更新数据库 → 再删除缓存&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;这是常见做法，但不能保证所有并发和故障场景下的强一致。比如数据库更新成功了，删除缓存却失败了，该怎么处理？这需要结合业务设计。&lt;/p&gt;&lt;p&gt;我也想逐步理解缓存穿透、击穿、雪崩、过期策略，以及分布式锁中的过期、续期和安全释放问题。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;7.2 消息队列和异步任务&lt;a href=&quot;#72-消息队列和异步任务&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;MQ 可以用于异步处理、解耦和流量缓冲，但不是每个项目都需要。&lt;/p&gt;&lt;p&gt;如果引入了，也要考虑：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;消息可能丢失、重复消费或乱序。&lt;/li&gt;
+&lt;li&gt;消费失败后如何重试，无法处理时如何记录。&lt;/li&gt;
+&lt;li&gt;服务重启后，未完成的任务怎么恢复。&lt;/li&gt;
+&lt;li&gt;多实例部署时，定时任务是否会重复执行。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;简单项目可以先用应用内任务；如果任务重要，就需要进一步考虑持久化、重试和恢复。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;7.3 搜索和文件存储&lt;a href=&quot;#73-搜索和文件存储&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Elasticsearch 适合全文搜索、相关性排序等场景；是否引入，要看查询需求和维护成本。&lt;/p&gt;&lt;p&gt;文件方面，对象存储可以管理上传文件，数据库保存文件标识和元数据。直传、预签名 URL、权限和过期时间，也需要结合业务设计。&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;八、测试和日志：能运行之后，怎么确认它可靠&lt;a href=&quot;#八测试和日志能运行之后怎么确认它可靠&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;以前看到功能正常显示，很容易觉得“已经完成了”。但从服务端角度看，正常路径之外还有异常、权限和并发。&lt;/p&gt;&lt;p&gt;我准备把测试分成三个层次理解：&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;类型&lt;/th&gt;&lt;th&gt;我想验证什么&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;单元测试&lt;/td&gt;&lt;td&gt;独立业务逻辑和边界条件&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;集成测试&lt;/td&gt;&lt;td&gt;数据库、模块或外部依赖之间的协作&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;端到端测试&lt;/td&gt;&lt;td&gt;关键用户流程是否按预期工作&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;比如删除菜单，不只要测试“删除成功”，还要考虑：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;菜单不存在怎么办？&lt;/li&gt;
+&lt;li&gt;有子菜单时是否允许删除？&lt;/li&gt;
+&lt;li&gt;用户没有权限时能否删除？&lt;/li&gt;
+&lt;li&gt;数据库操作失败后，数据是否仍然一致？&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;使用 AI 生成代码时也是一样：&lt;strong&gt;代码能运行，不等于业务规则、权限和边界都正确&lt;/strong&gt;。&lt;/p&gt;&lt;section&gt;&lt;h3&gt;日志与可观测性&lt;a href=&quot;#日志与可观测性&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;我先把常见能力区分清楚：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日志&lt;/strong&gt;：记录关键事件、错误上下文和请求标识，注意脱敏。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;指标&lt;/strong&gt;：观察请求量、延迟、错误率、资源使用和连接数。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;链路追踪&lt;/strong&gt;：定位一次请求经过多个组件时的耗时和故障。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;健康检查&lt;/strong&gt;：区分进程还活着，和服务是否真的具备处理请求的能力。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;后面再按项目需要了解结构化日志、OpenTelemetry、Prometheus 和 Grafana。&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;九、部署与运维：让项目不只在自己电脑上运行&lt;a href=&quot;#九部署与运维让项目不只在自己电脑上运行&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;我希望一个练习项目最终能被部署或演示出来，同时能解释它依赖什么、出了问题从哪里排查。&lt;/p&gt;&lt;section&gt;&lt;h3&gt;9.1 Linux 和 Nginx&lt;a href=&quot;#91-linux-和-nginx&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Linux 先围绕实际排查学习：文件权限、进程、端口、日志、磁盘和网络。&lt;/p&gt;&lt;p&gt;Nginx 则重点理解反向代理、静态资源、HTTPS 和负载均衡。配置时还要关注证书、转发头和超时，变更前先检查语法。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;想结合部署练习的问题：&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;本地能访问，外网访问不到，从哪里开始查？&lt;/li&gt;
+&lt;li&gt;遇到 &lt;code&gt;502&lt;/code&gt; 或 &lt;code&gt;504&lt;/code&gt;，如何区分网关、应用和上游服务的问题？&lt;/li&gt;
+&lt;li&gt;反向代理在项目里具体承担了什么职责？&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;9.2 Docker 和 Compose&lt;a href=&quot;#92-docker-和-compose&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;我先记住几个基本概念：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;镜像是运行模板，容器是镜像的运行实例。&lt;/li&gt;
+&lt;li&gt;Dockerfile 定义构建过程；多阶段构建可以减少运行镜像中的内容。&lt;/li&gt;
+&lt;li&gt;Volume 可以用于持久化数据。&lt;/li&gt;
+&lt;li&gt;Compose 可以管理多容器应用，但&lt;strong&gt;启动顺序不等于依赖服务已经准备就绪&lt;/strong&gt;。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;数据库端口、密钥和调试接口也不能为了方便就无条件暴露到公网。项目部署后，还要考虑备份与恢复。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;9.3 CI/CD&lt;a href=&quot;#93-cicd&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;我的第一步目标是理解并实践一条基础流程：&lt;/p&gt;&lt;div&gt;&lt;figure&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;pre&gt;&lt;code&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;提交代码&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;2&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 检查、测试、构建&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 生成制品或镜像&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 部署&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;5&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 健康检查&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;发布可以结合人工审批或自动化执行；数据库迁移、备份和回滚也要一起考虑。&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;十、AI 应用与 Agent：把模型能力接进业务链路&lt;a href=&quot;#十ai-应用与-agent把模型能力接进业务链路&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;AI 应用是我这条学习路线里的另一条重点。但模型调用只是开始，真正放进项目后，还需要处理数据、权限、失败和评估。&lt;/p&gt;&lt;section&gt;&lt;h3&gt;10.1 模型调用与流式交互&lt;a href=&quot;#101-模型调用与流式交互&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;我准备先掌握：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;模型 API、消息结构、上下文、Token 和结构化输出。&lt;/li&gt;
+&lt;li&gt;流式输出，以及断线、取消、超时、错误反馈。&lt;/li&gt;
+&lt;li&gt;请求延迟、调用失败、限流和费用。&lt;/li&gt;
+&lt;li&gt;对模型输出做验证、约束；必要时由人确认。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;想回答的问题：&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;一次 AI 对话，从前端到模型经过哪些步骤？&lt;/li&gt;
+&lt;li&gt;流式输出中断后，页面和服务端分别怎么处理？&lt;/li&gt;
+&lt;li&gt;上下文越来越长时，如何控制成本和延迟？&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;10.2 RAG：先把检索链路走通&lt;a href=&quot;#102-rag先把检索链路走通&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;RAG 的基本流程，我暂时这样理解：&lt;/p&gt;&lt;div&gt;&lt;figure&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;pre&gt;&lt;code&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;文档导入 → 解析与切分 → 向量化与存储&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;2&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;                             &lt;/span&gt;&lt;/span&gt;&lt;span&gt;↓&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;用户提问 → 检索 → 可选重排 → 组织上下文 → 生成回答 → 展示来源&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;结合之前学习过的 Elasticsearch、混合检索和 Rerank，我也给自己整理了几个需要持续验证的点：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;文档解析和分片质量会影响检索。&lt;/li&gt;
+&lt;li&gt;Embedding 用于语义表示；向量检索寻找相近内容。&lt;/li&gt;
+&lt;li&gt;混合检索可以结合关键词与向量检索；Rerank 可以进一步调整排序。&lt;/li&gt;
+&lt;li&gt;展示来源方便核对，但有引用不代表回答一定正确。&lt;/li&gt;
+&lt;li&gt;资料不足时，系统应允许说明不知道或要求补充信息。&lt;/li&gt;
+&lt;li&gt;文档和检索结果要遵守用户、项目或租户权限。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;回答出错时，我希望能先区分：是知识库没有内容、检索没有找到，还是模型没有正确使用找到的内容。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;10.3 Agent 与工具调用&lt;a href=&quot;#103-agent-与工具调用&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Agent 可以根据任务决定下一步行动，例如调用检索工具、获取结果后再决定是否继续。&lt;/p&gt;&lt;div&gt;&lt;figure&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;pre&gt;&lt;code&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;理解任务&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;2&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 选择行动&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 调用工具&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 获取结果&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;5&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;  &lt;/span&gt;&lt;/span&gt;&lt;span&gt;→ 继续或结束&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;之前学过的混合检索流水线，也可以被封装成一个工具，由 Agent 按需调用。&lt;/p&gt;&lt;p&gt;但模型提出工具调用，不代表它拥有最终执行权限。服务端仍然需要控制：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;参数校验和用户权限。&lt;/li&gt;
+&lt;li&gt;超时、失败处理和执行次数。&lt;/li&gt;
+&lt;li&gt;重复调用与幂等。&lt;/li&gt;
+&lt;li&gt;删除、转账、发消息等高风险操作的确认和审计。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;多 Agent 也不是默认更好。先说明分工能解决什么问题，再评估额外的协调、成本和复杂度。&lt;/p&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;10.4 评估与安全&lt;a href=&quot;#104-评估与安全&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;AI 项目不能只挑几个回答正确的问题演示。我想准备一组覆盖不同情况的测试：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;有答案、无答案、问题模糊。&lt;/li&gt;
+&lt;li&gt;检索结果相关和不相关。&lt;/li&gt;
+&lt;li&gt;不同用户的文档访问边界。&lt;/li&gt;
+&lt;li&gt;恶意文档或提示注入。&lt;/li&gt;
+&lt;li&gt;模型调用失败、超时和工具执行失败。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;同时分别观察检索结果、回答依据、引用、延迟和失败原因。日志里也要控制用户内容、文档内容及模型输入输出的记录范围。&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;十一、高并发和架构进阶：现阶段先理解取舍&lt;a href=&quot;#十一高并发和架构进阶现阶段先理解取舍&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;高并发、微服务和 Kubernetes 都值得了解，但我不打算为了练习项目，把它们一次性全部引入。&lt;/p&gt;&lt;section&gt;&lt;h3&gt;11.1 性能与高可用&lt;a href=&quot;#111-性能与高可用&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;我希望先建立一个排查顺序：&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;先测量，再定位瓶颈，再优化，最后验证。&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;瓶颈可能在数据库、外部 API、CPU、内存、连接池或网络，不一定都能靠加缓存解决。&lt;/p&gt;&lt;p&gt;同时先理解几个概念：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;限流&lt;/strong&gt;：控制进入系统的请求量。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;熔断&lt;/strong&gt;：下游持续故障时暂时停止调用。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;降级&lt;/strong&gt;：优先保证核心功能，暂时简化非核心能力。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;高可用&lt;/strong&gt;：考虑单点、健康检查、备份、故障转移和恢复。&lt;/li&gt;
+&lt;/ul&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;11.2 微服务和 Kubernetes&lt;a href=&quot;#112-微服务和-kubernetes&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;微服务可以带来独立部署和扩展能力，也会增加服务调用、数据一致性和运维复杂度。小团队或早期项目，模块化单体也可能是合适的选择。&lt;/p&gt;&lt;p&gt;Kubernetes 则是容器部署与运行平台，主要涉及调度、副本管理和滚动更新等。它和微服务不是一回事。&lt;/p&gt;&lt;p&gt;现阶段，我先认识 Pod、Deployment、Service、Ingress、ConfigMap 和 Secret，等项目需要时再深入实践。&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;十二、用一个项目把知识串起来&lt;a href=&quot;#十二用一个项目把知识串起来&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;看完这些内容，我更确定了一件事：学习路线最终还是要落回项目。&lt;/p&gt;&lt;p&gt;我准备以 &lt;strong&gt;AI 知识库问答&lt;/strong&gt; 作为一条练习主线，逐步把知识串起来：&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;方向&lt;/th&gt;&lt;th&gt;可以结合项目练习的内容&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;接口&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;文档上传、会话管理、问答和错误响应&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;数据库&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;用户、文档、分片、会话和消息建模&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;安全&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;登录、资源归属校验、密钥管理&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;AI&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;检索、生成、引用展示和基础评估&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;工程&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;测试、日志、部署、README 和已知限制&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;第一版不要求同时包含 Redis、MQ、微服务和 Kubernetes。先让核心链路清晰、可演示，再根据遇到的问题决定下一步。&lt;/p&gt;&lt;section&gt;&lt;h3&gt;面试时，我想怎样介绍项目&lt;a href=&quot;#面试时我想怎样介绍项目&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;以前容易把项目介绍写成技术栈清单。现在我更想围绕下面六个问题准备：&lt;/p&gt;&lt;ol&gt;
+&lt;li&gt;这个项目解决什么问题，目标用户是谁？&lt;/li&gt;
+&lt;li&gt;整体链路是什么，我实际负责哪一部分？&lt;/li&gt;
+&lt;li&gt;遇到了什么难点，为什么选择当前方案？&lt;/li&gt;
+&lt;li&gt;怎么验证正确性、效果和性能？&lt;/li&gt;
+&lt;li&gt;失败、并发和安全问题如何处理？&lt;/li&gt;
+&lt;li&gt;目前有哪些限制，下次准备怎么改进？&lt;/li&gt;
+&lt;/ol&gt;&lt;p&gt;同时把工作经验、个人实践和学习了解分开。没做过的部分，可以说自己的理解和计划，但不把它包装成已经上线的经验。&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;十三、近期复习清单&lt;a href=&quot;#十三近期复习清单&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;接下来我会用这份清单检查自己有没有真正把知识串起来：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt; 能解释 HTTP 方法、状态码，以及 Cookie、Session、JWT 的区别。&lt;/li&gt;
+&lt;li&gt; 能画出 NestJS 请求从 Controller 到数据库的链路。&lt;/li&gt;
+&lt;li&gt; 能说明 DTO 校验、Guard 和异常处理各自的职责。&lt;/li&gt;
+&lt;li&gt; 能设计并解释用户、角色、菜单之间的关系。&lt;/li&gt;
+&lt;li&gt; 能写常见 SQL，并解释索引、事务和并发更新。&lt;/li&gt;
+&lt;li&gt; 能说明越权、SQL 注入、XSS、CSRF 的基本防护方向。&lt;/li&gt;
+&lt;li&gt; 能部署或演示一个前后端项目，并解释配置和排障过程。&lt;/li&gt;
+&lt;li&gt; 能画出 RAG 链路，并说明回答错误时如何排查。&lt;/li&gt;
+&lt;li&gt; 能清楚区分自己在工作项目和学习项目中的真实贡献。&lt;/li&gt;
+&lt;/ul&gt;&lt;hr /&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;小结&lt;a href=&quot;#小结&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;整理完这张地图，我对“前端转全栈”有了一个更具体的理解：&lt;/p&gt;&lt;p&gt;它不是把前端、后端和 AI 的所有技术名词都学一遍，而是尝试跟着一条业务链路，逐步理解请求、数据、权限、部署和模型能力是怎么配合的。&lt;/p&gt;&lt;p&gt;现阶段，我给自己的顺序是：&lt;/p&gt;&lt;div&gt;&lt;figure&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;pre&gt;&lt;code&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;1&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;先补服务端基础&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;2&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;     &lt;/span&gt;&lt;/span&gt;&lt;span&gt;↓&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;用 NestJS + 数据库完成业务模块&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;     &lt;/span&gt;&lt;/span&gt;&lt;span&gt;↓&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;5&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;接入模型调用和 RAG&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;6&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;     &lt;/span&gt;&lt;/span&gt;&lt;span&gt;↓&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;7&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;补测试、日志与部署&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;8&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span&gt;     &lt;/span&gt;&lt;/span&gt;&lt;span&gt;↓&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;9&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;根据项目和岗位需求继续扩展&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;这份路线会随着实践继续调整。对现在的我来说，比“学了多少个名词”更重要的是：&lt;strong&gt;能不能把自己做过的东西讲清楚，也能看见它暂时还做不到什么。&lt;/strong&gt;&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h2&gt;参考资料&lt;a href=&quot;#参考资料&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;后续查阅时，我会优先结合项目实际使用的版本看官方文档：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://docs.nestjs.com/&quot; target=&quot;_blank&quot;&gt;NestJS 官方文档&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://nodejs.org/docs/&quot; target=&quot;_blank&quot;&gt;Node.js 官方文档&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://typeorm.io/&quot; target=&quot;_blank&quot;&gt;TypeORM 官方文档&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://dev.mysql.com/doc/&quot; target=&quot;_blank&quot;&gt;MySQL 官方文档&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.postgresql.org/docs/&quot; target=&quot;_blank&quot;&gt;PostgreSQL 官方文档&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://redis.io/docs/&quot; target=&quot;_blank&quot;&gt;Redis 官方文档&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://docs.docker.com/&quot; target=&quot;_blank&quot;&gt;Docker 官方文档&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://developer.mozilla.org/&quot; target=&quot;_blank&quot;&gt;MDN Web 文档&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/&quot; target=&quot;_blank&quot;&gt;Spring 官方文档&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;hr /&gt;&lt;p&gt;&lt;em&gt;昇哥 · 2026年12月&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;JS 全栈 × AI 学习途中，把思考和实践慢慢整理下来。&lt;/em&gt;&lt;/p&gt;&lt;/section&gt;</content:encoded></item><item><title>从 0 到全栈 AI 简历（14）：前端转全栈，变的是看事情的角度</title><link>https://fridolph.github.io/fridolph-blog/posts/2026-09-28__fullstack-perspective-shift/</link><guid isPermaLink="true">https://fridolph.github.io/fridolph-blog/posts/2026-09-28__fullstack-perspective-shift/</guid><pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;上一篇讲的是”怎么做”：一张七步阶梯，从”一句话”走到”能验证”。&lt;/p&gt;&lt;p&gt;这一篇讲更难说清的一件事 —— &lt;strong&gt;我作为前端出身的人，做完这个项目之后，看东西的方式变了什么。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;以及：&lt;strong&gt;接下来还有 AI 功能要接，它会逼着我再变一次。&lt;/strong&gt;&lt;/p&gt;&lt;/blockquote&gt;
 &lt;hr /&gt;
 &lt;section&gt;&lt;h2&gt;一、我原来以为”转全栈”= 多学一门语言&lt;a href=&quot;#一我原来以为转全栈-多学一门语言&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;一开始的设想很朴素：前端是 Vue、CSS、状态管理，全栈就是再加 NestJS、PostgreSQL、Prisma。&lt;/p&gt;&lt;p&gt;⚠️ 语法和 API 确实都能查。但我做了这十几个模块之后发现，&lt;strong&gt;真正难的不是这些&lt;/strong&gt;。&lt;/p&gt;&lt;p&gt;难的是：&lt;strong&gt;同一件事，我要多考虑几个维度了。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;而多出来的那些维度，我一开始根本没有”该考虑它”的自觉 —— 不是因为不会，是因为&lt;strong&gt;不知道有这回事&lt;/strong&gt;。&lt;/p&gt;&lt;hr /&gt;&lt;/section&gt;
 &lt;section&gt;&lt;h2&gt;二、最根本的变化：从”这一次”到”半年之后”&lt;a href=&quot;#二最根本的变化从这一次到半年之后&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;如果只让我说一条，就是这条。&lt;/p&gt;
@@ -13771,12 +14311,7 @@ const a = new Date();
 
 
 
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;概念&lt;/th&gt;&lt;th&gt;说明&lt;/th&gt;&lt;th&gt;示例&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;环境变量&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;存储在系统中的配置&lt;/td&gt;&lt;td&gt;&lt;code&gt;process.env.PORT&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;.env 文件&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;存储环境变量的文件&lt;/td&gt;&lt;td&gt;&lt;code&gt;.env.development&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;ConfigService&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;获取配置的服务&lt;/td&gt;&lt;td&gt;&lt;code&gt;configService.get(&apos;PORT&apos;)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;配置验证&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;验证配置的正确性&lt;/td&gt;&lt;td&gt;Joi Schema&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;配置命名空间&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;组织配置的方式&lt;/td&gt;&lt;td&gt;&lt;code&gt;registerAs(&apos;database&apos;, ...)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;下节课预告 🚀&lt;a href=&quot;#下节课预告-&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;下一节课，我们将学习 &lt;strong&gt;异步编程与 RxJS&lt;/strong&gt;，这是 NestJS 中处理异步操作的重要机制。RxJS 提供了强大的响应式编程能力，可以：&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;🔄 处理复杂的异步流&lt;/li&gt;
-&lt;li&gt;🎯 组合多个异步操作&lt;/li&gt;
-&lt;li&gt;⚡ 优化性能和资源使用&lt;/li&gt;
-&lt;li&gt;🛡️ 更好地处理错误&lt;/li&gt;
-&lt;/ul&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;延伸学习资源 📚&lt;a href=&quot;#延伸学习资源-&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;概念&lt;/th&gt;&lt;th&gt;说明&lt;/th&gt;&lt;th&gt;示例&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;环境变量&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;存储在系统中的配置&lt;/td&gt;&lt;td&gt;&lt;code&gt;process.env.PORT&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;.env 文件&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;存储环境变量的文件&lt;/td&gt;&lt;td&gt;&lt;code&gt;.env.development&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;ConfigService&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;获取配置的服务&lt;/td&gt;&lt;td&gt;&lt;code&gt;configService.get(&apos;PORT&apos;)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;配置验证&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;验证配置的正确性&lt;/td&gt;&lt;td&gt;Joi Schema&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;配置命名空间&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;组织配置的方式&lt;/td&gt;&lt;td&gt;&lt;code&gt;registerAs(&apos;database&apos;, ...)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/section&gt;&lt;section&gt;&lt;h3&gt;延伸学习资源 📚&lt;a href=&quot;#延伸学习资源-&quot;&gt;&lt;span&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href=&quot;https://docs.nestjs.com/techniques/configuration&quot; target=&quot;_blank&quot;&gt;NestJS 官方文档 - Configuration&lt;/a&gt; - 官方完整指南&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://12factor.net/config&quot; target=&quot;_blank&quot;&gt;12-Factor App - Config&lt;/a&gt; - 配置管理最佳实践&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://joi.dev/api/&quot; target=&quot;_blank&quot;&gt;Joi 官方文档&lt;/a&gt; - 配置验证库&lt;/li&gt;
